@@ -1,0 +1,29 @@
+/* selector {
+    property: value;
+} */
+
+p {
+    color: green;
+}
+
+
+h1{
+            background-color: dark green;
+        }
+        p{
+            color: red;
+            font-size: 100px;
+            font-style: italic;
+            font-family: Arial, Helvetica, sans-serif;
+            font-weight: bold;
+            txet-decoration: underline;
+
+        }
+        .linkin{
+            color: blue;
+            text-decoration: none;
+        }
+        *{
+            color: aqua(106, 90, 205);
+            background-color: black;
+        }
